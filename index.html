@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="展示多个软件，支持 Mac 和 iOS 平台。">
+    <meta name="keywords" content="Mac 软件, iOS 软件, 下载">
+    <meta name="author" content="你的名字">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph Tags for Social Sharing -->
+    <meta property="og:title" content="软件展示">
+    <meta property="og:description" content="展示多个软件，支持 Mac 和 iOS 平台。">
+    <meta property="og:image" content="images/mac-software1.png">
+    <meta property="og:url" content="https://your-website.com">
+    <meta property="og:type" content="website">
+    <title id="page-title">软件展示</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: #007bff;
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        .top-links {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .language-select select,
+        .about-me a {
+            border: none;
+            background: transparent;
+            font-size: 1em;
+            cursor: pointer;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .about-me a:hover {
+            text-decoration: underline;
+        }
+
+        .platform-section {
+            padding: 40px 0;
+            background-color: #fff;
+            margin: 20px 0;
+        }
+
+        .platform-section h2 {
+            font-size: 2.5em;
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .software-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .software {
+            text-align: center;
+            width: 250px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .software img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .software a {
+            text-decoration: none;
+            padding: 12px 25px;
+            color: white;
+            background: #007bff;
+            border-radius: 5px;
+            font-size: 1.1em;
+        }
+
+        .software a:hover {
+            background: #0056b3;
+        }
+
+        .software-description {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+
+            header p {
+                font-size: 1.1em;
+            }
+
+            .platform-section h2 {
+                font-size: 2em;
+            }
+
+            .software-list {
+                justify-content: center;
+            }
+
+            .software {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            header p {
+                font-size: 1em;
+            }
+
+            .platform-section h2 {
+                font-size: 1.8em;
+            }
+
+            .software-list {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .software {
+                width: 80%;
+            }
+
+            .software a {
+                font-size: 1em;
+                padding: 10px 20px;
+            }
+
+            .software-description {
+                font-size: 0.85em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="header-title">欢迎访问我的软件展示平台</h1>
+        <p id="header-subtitle">为你提供 Mac 和 iOS 平台的高效软件解决方案。</p>
+        <div class="top-links">
+            <div class="about-me">
+                <a href="about.html" target="_blank">关于我</a>
+            </div>
+            <div class="language-select">
+                <select id="language-select" onchange="changeLanguage(this.value)">
+                    <option value="zh-CN">中文</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <section class="platform-section">
+        <h2 id="mac-title">Mac 软件</h2>
+        <div class="software-list">
+            <div class="software">
+                <img src="images/mac-software1.png" alt="Mac 软件 1">
+                <p class="software-description" id="mac-software1-description">一个高效的任务管理工具，让你的工作井井有条。</p>
+                <a href="#" target="_blank" id="mac-software1-link">下载 Mac 软件 1</a>
+            </div>
+            <div class="software">
+                <img src="images/mac-software2.png" alt="Mac 软件 2">
+                <p class="software-description" id="mac-software2-description">实时同步功能，随时随地查看文件。</p>
+                <a href="#" target="_blank" id="mac-software2-link">下载 Mac 软件 2</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 我的软件. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const languageContent = {
+            "zh-CN": {
+                "page-title": "软件展示",
+                "header-title": "欢迎访问我的软件展示平台",
+                "header-subtitle": "为你提供 Mac 和 iOS 平台的高效软件解决方案。",
+                "mac-title": "Mac 软件",
+                "mac-software1-description": "一个高效的任务管理工具，让你的工作井井有条。",
+                "mac-software2-description": "实时同步功能，随时随地查看文件。",
+            },
+            "en": {
+                "page-title": "Software Showcase",
+                "header-title": "Welcome to my Software Showcase",
+                "header-subtitle": "Providing efficient software solutions for Mac and iOS platforms.",
+                "mac-title": "Mac Software",
+                "mac-software1-description": "An efficient task management tool to keep your work organized.",
+                "mac-software2-description": "Real-time sync feature to view your files anytime, anywhere.",
+            }
+        };
+
+        function detectLanguage() {
+            const userLanguage = navigator.language || navigator.userLanguage;
+            const supportedLanguages = ["zh-CN", "en"];
+            const defaultLanguage = "en";
+
+            const languageToUse = supportedLanguages.includes(userLanguage) ? userLanguage : defaultLanguage;
+
+            changeLanguage(languageToUse);
+        }
+
+        function changeLanguage(lang) {
+            const content = languageContent[lang];
+            document.getElementById("page-title").innerText = content["page-title"];
+            document.getElementById("header-title").innerText = content["header-title"];
+            document.getElementById("header-subtitle").innerText = content["header-subtitle"];
+            document.getElementById("mac-title").innerText = content["mac-title"];
+            document.getElementById("mac-software1-description").innerText = content["mac-software1-description"];
+            document.getElementById("mac-software2-description").innerText = content["mac-software2-description"];
+        }
+
+        detectLanguage();
+    </script>
+</body>
+
+</html>
